@@ -1,0 +1,14 @@
+Django==6.0
+django-cors-headers==4.7.0
+django-debug-toolbar==5.1.0
+django-filter==25.1
+djangorestframework==3.15.2
+djangorestframework_simplejwt==5.5.0
+drf-yasg==1.21.10
+gunicorn==23.0.0
+python-dotenv==1.1.0
+requests==2.32.4
+openpyxl==3.1.5
+psycopg2-binary==2.9.10
+reportlab==4.4.6
+django-qrcode==0.3
